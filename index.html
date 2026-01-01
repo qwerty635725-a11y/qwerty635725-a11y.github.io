@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Моя первая игра</title>
+<style>
+body {
+  background:#111;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+  margin-top:50px;
+}
+button {
+  font-size:20px;
+  padding:15px 30px;
+  border:none;
+  border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>🎮 Моя первая игра</h1>
+<p id="score">Очки: 0</p>
+<button onclick="clicker()">НАЖМИ МЕНЯ</button>
+
+<script>
+let score = 0;
+function clicker() {
+  score++;
+  document.getElementById("score").innerText = "Очки: " + score;
+}
+</script>
+
+</body>
+</html>
